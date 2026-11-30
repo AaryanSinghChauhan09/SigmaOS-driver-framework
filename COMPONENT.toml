@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-driver-framework"
+tier = 2
+stability = "beta"
+language = "rust"
+description = "Driver registration, compatible-ID device matching, and probe/bind/remove lifecycle for SigmaOS"
+upstream = []
+
+[contract]
+provides = ["driver-framework", "device-matching", "driver-lifecycle"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "Compiles and passes AAA unit tests"
+next_milestone = "Bus enumeration (PCI/USB/ACPI) and real driver binding"

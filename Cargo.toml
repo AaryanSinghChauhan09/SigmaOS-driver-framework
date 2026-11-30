@@ -1,0 +1,17 @@
+[package]
+name = "sigmaos_driver_framework"
+version = "0.1.0"
+edition = "2021"
+authors = ["SigmaOS Team"]
+description = "Driver registration, device matching, and lifecycle management for SigmaOS"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-driver-framework"
+readme = "README.md"
+keywords = ["driver", "device", "os", "framework"]
+categories = ["os", "hardware-support"]
+
+[dependencies]
+thiserror = "1.0"
+
+[dev-dependencies]
+tempfile = "3"
