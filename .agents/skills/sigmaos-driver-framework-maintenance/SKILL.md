@@ -1,6 +1,6 @@
 ---
 name: sigmaos-driver-framework-maintenance
-description: Maintain SigmaOS-driver-framework (system): Driver registration, compatible-ID device matching, and probe/bind/remove lifecycle for SigmaOS
+description: "Maintain SigmaOS-driver-framework (system): Driver registration, compatible-ID device matching, and probe/bind/remove lifecycle for SigmaOS"
 ---
 
 # SigmaOS-driver-framework Maintenance & Parity Skill
