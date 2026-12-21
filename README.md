@@ -30,5 +30,4 @@ cargo fmt
 
 ## See Also
 
-- [SigmaOS-sigma-drivers](https://github.com/AaryanSinghChauhan09/SigmaOS-sigma-drivers) — driver collection
-- [SigmaOS-interrupt](https://github.com/AaryanSinghChauhan09/SigmaOS-interrupt) — interrupt handling
+- [SigmaOS-sigma-drivers](https://github.com/AaryanSinghChauhan09/SigmaOS-drivers) — driver collection
