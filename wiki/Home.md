@@ -4,7 +4,7 @@ Driver registration, compatible-ID device matching, and probe/bind/remove lifecy
 
 ## Overview
 
-`SigmaOS-driver-framework` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-driver-framework` — Driver registration, compatible-ID device matching, and probe/bind/remove lifecycle for SigmaOS. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
