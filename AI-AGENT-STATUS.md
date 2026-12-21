@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-driver-framework
 - **Description:** Driver registration, compatible-ID device matching, and probe/bind/remove lifecycle for SigmaOS
-- **Implementation:** Rust crate — 2 source file(s), ~343 LOC
+- **Implementation:** Rust — 2 source file(s), ~343 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
 - **Last commit:** docs: fix broken See-Also links to nonexistent repos (2026-12-21)
