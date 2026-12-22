@@ -6,7 +6,7 @@ Driver registration, compatible-ID device matching, and probe/bind/remove lifecy
 
 SigmaOS-driver-framework is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `driver-framework` `device-matching` `driver-lifecycle`
+**Provides:** `driver-framework`, `device-matching`, `driver-lifecycle`
 
 **Depends on:** (none)
 
