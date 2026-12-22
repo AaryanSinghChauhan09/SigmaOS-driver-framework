@@ -30,4 +30,4 @@ cargo fmt
 
 ## See Also
 
-- [SigmaOS-sigma-drivers](https://github.com/AaryanSinghChauhan09/SigmaOS-drivers) — driver collection
+- [SigmaOS-drivers](https://github.com/AaryanSinghChauhan09/SigmaOS-drivers) — driver collection
