@@ -28,6 +28,12 @@ cargo clippy
 cargo fmt
 ```
 
+## What's next
+
+- Declared next milestone: Bus enumeration (PCI/USB/ACPI) and real driver binding
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
+
 ## See Also
 
 - [SigmaOS-drivers](https://github.com/AaryanSinghChauhan09/SigmaOS-drivers) — driver collection
